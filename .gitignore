@@ -1,0 +1,16 @@
+# Eclipse / STS files
+.project
+.classpath
+.settings/
+
+# Maven build folder
+target/
+
+# Logs
+logs/
+
+# OS files
+Thumbs.db
+.DS_Store
+.factorypath
+*.lnk
